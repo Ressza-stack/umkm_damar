@@ -1,0 +1,116 @@
+/* =====================================================
+   style.css - CSS tambahan milik kita sendiri
+   Bootstrap sudah mengatur hampir semua tampilan.
+   File ini hanya untuk hal yang tidak ada di Bootstrap.
+   ===================================================== */
+
+/* ---------- WARNA TEMA (nasi kuning: kunyit & daun pisang) ---------- */
+:root {
+    --warna-utama: #b45309;
+    --warna-kedua: #fef3c7;
+}
+
+.bg-tema {
+    background-color: var(--warna-utama) !important;
+}
+
+.btn-tema {
+    background-color: var(--warna-utama);
+    border-color: var(--warna-utama);
+    color: #fff;
+}
+
+.btn-tema:hover,
+.btn-tema:focus {
+    background-color: var(--warna-utama);
+    border-color: var(--warna-utama);
+    filter: brightness(0.9);
+    color: #fff;
+}
+
+.text-tema {
+    color: var(--warna-utama);
+}
+
+/* ---------- HERO / BANNER (beranda) ---------- */
+/* "../" artinya naik satu folder (dari css/ ke assets/), lalu masuk img/banner/ */
+.hero {
+    min-height: 60vh;
+    background-image:
+        linear-gradient(rgba(60, 25, 0, 0.55), rgba(60, 25, 0, 0.55)), /* lapisan gelap agar tulisan terbaca */
+        url("../img/banner/banner-nasi-kuning.svg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* ---------- FOTO PRODUK ---------- */
+/* Semua foto produk dibuat persegi (1:1) dan dipotong rapi,
+   supaya tinggi card sama walaupun ukuran fotonya berbeda. */
+.foto-produk {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* Card produk sedikit terangkat saat disentuh */
+.card-produk {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card-produk:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ---------- TOMBOL FILTER KATEGORI (halaman produk) ---------- */
+.nav-pills .nav-link {
+    color: var(--warna-utama);
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .nav-link:hover {
+    background-color: var(--warna-utama);
+    color: #fff;
+}
+
+/* Saat melompat ke #kategori, judulnya tidak tertutup navbar yang menempel di atas */
+.kategori {
+    scroll-margin-top: 90px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---------- JUMLAH PESANAN (halaman detail) ---------- */
+.input-jumlah {
+    max-width: 90px;
+    text-align: center;
+}
+
+/* ---------- TOMBOL WHATSAPP MELAYANG ---------- */
+.tombol-wa {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+}
+
+/* ---------- LATIHAN MISI CAROUSEL ---------- */
+/* Tempel di PALING BAWAH style.css milikmu. */
+
+/* Semua slide setinggi 60% layar, supaya carousel tidak naik-turun saat slide berganti */
+.slide-carousel {
+    min-height: 60vh;
+}
+
+/* MISI 8 (tantangan): gambar banner kedua untuk slide 3.
+   Ganti nama file dengan banner keduamu (rasio lebar, tanpa teks). */
+.hero-2 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../img/banner/banner-promo.jpg");
+    background-size: cover;
+    background-position: center;
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nasi Kuning Damar - Nasi Kuning Rumahan Cibinong</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/img/logo/logo-nasi-kuning-damar.svg" alt="Logo Nasi Kuning Damar" width="40" height="40">
+                Nasi Kuning Damar
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-utama"
+                    aria-controls="menu-utama" aria-expanded="false" aria-label="Buka menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu-utama">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produk.html">Produk Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="promo" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#promo" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#promo" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+        <div class="carousel-inner">
+
+            <!-- ============ SLIDE 1 ============ -->
+            <div class="carousel-item active">
+                <div class="hero slide-carousel d-flex align-items-center text-white">
+                    <div class="container text-center py-5">
+                        <h1 class="display-4 fw-bold">Nasi Kuning Kumis</h1>
+                        <p class="lead mb-4">ga kumis ga keren</p>
+                        <a href="#produk" class="btn btn-light btn-lg">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+            <!-- ============ AKHIR SLIDE 1 ============ -->
+            <!-- ============ SLIDE 2 ============ -->
+            <div class="carousel-item active">
+                <div class="hero slide-carousel d-flex align-items-center text-white">
+                    <div class="container text-center py-5">
+                        <h2 class="display-5 fw-bold">GRATIS BUAT ANAK YATIM PIATU</h2>
+                        <p class="lead mb-4">HARI JUMAT 10RB AN</p>
+                        <a href="#kontak" class="btn btn-light btn-lg">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <!-- ============ AKHIR SLIDE 2 ============ -->
+
+            MISI 3: SLIDE 2 (promo)
+                 a Salin SELURUH blok SLIDE 1 (dari <div class="carousel-item active"> sampai </div> penutupnya).
+                 b Tempel di sini.
+                 c Hapus kata "active" (hanya slide 1 yang boleh active).
+                 d Ganti class "hero" menjadi "bg-tema" (latar warna, tanpa gambar).
+                 e Ganti <h1 ...> menjadi <h2 class="display-5 fw-bold"> berisi promo UMKM-mu, lalu ubah tagline dan tombolnya. -->
+
+            MISI 8 (TANTANGAN): SLIDE 3 bergambar
+                 Salin slide 1 lagi, hapus "active", ganti class "hero" menjadi "hero-2", ubah isinya.
+                 Jangan lupa tambah indikator ketiga (data-bs-slide-to="2").
+
+        </div><!-- /.carousel-inner -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#banner" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Sebelumnya</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#banner" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Berikutnya</span>
+        </button>
+
+    </section>
+    <!-- ================= AKHIR CAROUSEL ================= -->
+
+    <!-- ================= KEUNGGULAN ================= -->
+    <section class="py-4 bg-body-tertiary border-bottom">
+        <div class="container">
+            <div class="row text-center g-3">
+                <div class="col-12 col-md-4"><i class="bi bi-fire fs-2 text-tema"></i><p class="fw-bold mb-0">Dimasak segar tiap pagi</p></div>
+                <div class="col-12 col-md-4"><i class="bi bi-check-circle fs-2 text-tema"></i><p class="fw-bold mb-0">Tanpa pengawet</p></div>
+                <div class="col-12 col-md-4"><i class="bi bi-truck fs-2 text-tema"></i><p class="fw-bold mb-0">Bisa antar untuk pesanan acara</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MENU UNGGULAN ================= -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Menu Unggulan</h2>
+                <p class="text-muted">Nasi kuning porsian, nasi box, sampai tumpeng untuk acara spesial.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                        <img src="assets/img/produk/nasi-kuning-original.svg" class="card-img-top foto-produk" alt="Nasi Kuning Original">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Nasi Kuning</p>
+                            <h5 class="card-title">Nasi Kuning Original</h5>
+                            <p class="card-text fw-bold mb-0">Rp12.000 <span class="fw-normal text-muted">/ porsi</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=nasi-kuning-original" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Nasi Kuning Original" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Nasi Kuning Original via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                    <span class="badge text-bg-danger position-absolute top-0 start-0 m-2">Terlaris</span>
+                        <img src="assets/img/produk/nasi-kuning-ayam.svg" class="card-img-top foto-produk" alt="Nasi Kuning Ayam Goreng">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Nasi Kuning</p>
+                            <h5 class="card-title">Nasi Kuning Ayam Goreng</h5>
+                            <p class="card-text fw-bold mb-0">Rp18.000 <span class="fw-normal text-muted">/ porsi</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=nasi-kuning-ayam" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Nasi Kuning Ayam Goreng" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Nasi Kuning Ayam Goreng via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                    <span class="badge text-bg-success position-absolute top-0 start-0 m-2">Favorit</span>
+                        <img src="assets/img/produk/nasi-kuning-komplit.svg" class="card-img-top foto-produk" alt="Nasi Kuning Komplit">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Nasi Kuning</p>
+                            <h5 class="card-title">Nasi Kuning Komplit</h5>
+                            <p class="card-text fw-bold mb-0">Rp22.000 <span class="fw-normal text-muted">/ porsi</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=nasi-kuning-komplit" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Nasi Kuning Komplit" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Nasi Kuning Komplit via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                        <img src="assets/img/produk/nasi-box.svg" class="card-img-top foto-produk" alt="Nasi Box Nasi Kuning">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Paket &amp; Tumpeng</p>
+                            <h5 class="card-title">Nasi Box Nasi Kuning</h5>
+                            <p class="card-text fw-bold mb-0">Rp25.000 <span class="fw-normal text-muted">/ box</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=nasi-box" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Nasi Box Nasi Kuning" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Nasi Box Nasi Kuning via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                    <span class="badge text-bg-warning position-absolute top-0 start-0 m-2">Hemat</span>
+                        <img src="assets/img/produk/paket-keluarga.svg" class="card-img-top foto-produk" alt="Paket Keluarga (4 Porsi)">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Paket &amp; Tumpeng</p>
+                            <h5 class="card-title">Paket Keluarga (4 Porsi)</h5>
+                            <p class="card-text fw-bold mb-0">Rp85.000 <span class="fw-normal text-muted">/ paket</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=paket-keluarga" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Paket Keluarga (4 Porsi)" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Paket Keluarga (4 Porsi) via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <div class="card card-produk h-100 shadow-sm">
+                    <span class="badge text-bg-info position-absolute top-0 start-0 m-2">Acara</span>
+                        <img src="assets/img/produk/tumpeng-mini.svg" class="card-img-top foto-produk" alt="Tumpeng Mini Nasi Kuning">
+                        <div class="card-body">
+                            <p class="text-muted small mb-1">Paket &amp; Tumpeng</p>
+                            <h5 class="card-title">Tumpeng Mini Nasi Kuning</h5>
+                            <p class="card-text fw-bold mb-0">Rp250.000 <span class="fw-normal text-muted">/ tumpeng</span></p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3 d-flex gap-2">
+                            <a href="detail.html?id=tumpeng-mini" class="btn btn-tema flex-fill">Detail</a>
+                            <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan Tumpeng Mini Nasi Kuning" class="btn btn-success" target="_blank" rel="noopener" aria-label="Pesan Tumpeng Mini Nasi Kuning via WhatsApp" title="Pesan via WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="produk.html" class="btn btn-outline-dark btn-lg">
+                    Lihat Semua Menu <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <!-- Footer ini SAMA PERSIS di semua halaman (index, produk, detail, kontak). -->
+    <footer class="bg-tema text-white pt-4 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5 class="fw-bold">Nasi Kuning Damar</h5>
+                    <p class="mb-0"><i class="bi bi-geo-alt"></i> Jl. Contoh No. 12, Cibinong, Kabupaten Bogor</p>
+                </div>
+                <div class="col-md-6 mb-3 text-md-end">
+                    <p class="mb-1"><a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau bertanya" class="text-white text-decoration-none"><i class="bi bi-whatsapp"></i> <span data-telp>+62-896-8830-6596</span></a></p>
+                    <p class="mb-0 small"><a href="index.html" class="text-white">Beranda</a> &bull; <a href="produk.html" class="text-white">Produk</a> &bull; <a href="kontak.html" class="text-white">Kontak</a></p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center small mb-0">&copy; 2026 Nasi Kuning Damar</p>
+        </div>
+    </footer>
+
+    <!-- Tombol WhatsApp melayang (ada di semua halaman) -->
+    <a href="https://wa.me/+62-896-8830-6596" data-wa="Halo Nasi Kuning Damar, saya mau pesan nasi kuning"
+       class="btn btn-success rounded-circle shadow position-fixed bottom-0 end-0 m-4 tombol-wa"
+       target="_blank" rel="noopener" aria-label="Pesan via WhatsApp">
+        <i class="bi bi-whatsapp fs-3"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="assets/js/site.js"></script>
+</body>
+</html>
